@@ -2,17 +2,17 @@
 
 ## 🌐 Critical Infrastructure Cyber Defense
 
-[Status](https://shields.io)
-[Focus](https://shields.io)
-[Infra](https://shields.io)
-[SOC](https://shields.io) 
-[DFIR](https://shields.io)
-[OT/ICS](https://shields.io)
-[SCADA](https://shields.io)
-[MilitaryCyber](https://shields.io)
-[CriticalInfra](https://shields.io)
-[ThreatHunting](https://shields.io)
-[IncidentResponse](https://shields.io)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen)
+![Focus](https://img.shields.io/badge/Focus-Cybersecurity-blue)
+![Infra](https://img.shields.io/badge/Infra-Critical_Infrastructure-red)
+![SOC](https://img.shields.io/badge/SOC-Security_Operations-blue)
+![DFIR](https://img.shields.io/badge/DFIR-Digital_Forensics-orange)
+![OT/ICS](https://img.shields.io/badge/OT%2FICS-Industrial_Security-darkred)
+![SCADA](https://img.shields.io/badge/SCADA-Industrial_Control-purple)
+![Military Cyber](https://img.shields.io/badge/Military-Cyber_Defense-darkgreen)
+![Critical Infra](https://img.shields.io/badge/Critical-Infrastructure_Protection-red)
+![Threat Hunting](https://img.shields.io/badge/Threat-Hunting-yellow)
+![Incident Response](https://img.shields.io/badge/Incident-Response-orange)
 
 Este portfólio reúne projetos dedicados à **segurança cibernética de infraestruturas críticas**, incluindo ambientes OT/ICS, SCADA, telecom, satcom, defesa militar e simulações completas de DFIR, MITRE ATT&CK, logs, IOCs e resposta a incidentes.
 
@@ -27,62 +27,52 @@ A proposta é ser simples, acessível e útil tanto para iniciantes quanto para 
 
 ## 🚀 Meus Projetos
 
-- **[Cyber Operations Control Center (COCC)](https://github.com)** — Centro integrado de operações SOC, DFIR, Threat Intelligence e defesa de infraestruturas críticas.
-- **[BlueTeam Log Analyzer](https://github.com)** — Automação em Python para análise de logs com regras Sigma e geração de relatórios.
-- **[Critical Infrastructure CyberDefense](https://github.com)** — Simulações OT/ICS completas para setores de água, energia e nuclear.
-- **[CruiseShip-Sec-Mitigation](https://github.com)** — Defesa cibernética marítima, análise forense e playbooks de resposta.
-- **[Defesa-C2-Cyber](https://github.com)** — Proteção de sistemas de comando e controle, telecomunicações e satélites.
-- **[Tower-Satsec-Mitigation](https://github.com)** — Checklists, scripts e mitigações para torres e enlaces satelitais.
+- **Cyber Operations Control Center (COCC)**  
+  Centro integrado de operações SOC, DFIR, Threat Intelligence e defesa de infraestruturas críticas.
+
+- **BlueTeam Log Analyzer**  
+  Automação em Python para análise de logs com regras Sigma e geração de relatórios.
+
+- **Critical Infrastructure CyberDefense**  
+  Simulações OT/ICS para setores de água, energia e nuclear.
+
+- **CruiseShip-Sec-Mitigation**  
+  Defesa cibernética marítima, análise forense e playbooks de resposta.
+
+- **Defesa-C2-Cyber**  
+  Proteção de sistemas de comando e controle, telecomunicações e satélites.
+
+- **Tower-Satsec-Mitigation**  
+  Checklists, scripts e mitigações para torres e enlaces satelitais.
 
 ## 📁 Estrutura Geral dos Projetos
 
-- `docs/` – documentação técnica (arquitetura, threat model, diagramas).
-- `dfir/` – análises forenses e fluxos de investigação.
-- `logs/` – telemetria, eventos e correlação.
-- `iocs/` – indicadores de comprometimento.
-- `incidentes/` – descrição e impacto dos eventos.
-- `playbooks/` – resposta a incidentes e mitigação.
-- `mitre/` – técnicas e táticas mapeadas.
+- `docs/` : documentação técnica, arquitetura, threat model e diagramas.
+- `dfir/` : análises forenses e fluxos de investigação.
+- `logs/` : telemetria, eventos e correlação.
+- `iocs/` : indicadores de comprometimento.
+- `incidentes/` : descrição e impacto dos eventos.
+- `playbooks/` : resposta a incidentes e mitigação.
+- `mitre/` : técnicas e táticas mapeadas.
 
 ## 🏷️ Topics do Repositório
 
-![Cybersecurity](https://shields.io)
-![Critical Infrastructure](https://shields.io)
-![OT Security](https://shields.io)
-![ICS Security](https://shields.io)
-![DFIR](https://shields.io)
-![Incident Response](https://shields.io)
-![Blue Team](https://shields.io)
-![SCADA](https://shields.io)
-![Water Treatment](https://shields.io)
-![Power Grid](https://shields.io)
-![Nuclear Security](https://shields.io)
-![MITRE ATT&CK](https://shields.io)
+![Cybersecurity](https://img.shields.io/badge/Topic-Cybersecurity-blue)
+![Blue Team](https://img.shields.io/badge/Topic-Blue_Team-blue)
+![SOC](https://img.shields.io/badge/Topic-SOC-blue)
+![DFIR](https://img.shields.io/badge/Topic-DFIR-orange)
+![OT Security](https://img.shields.io/badge/Topic-OT_Security-red)
+![ICS Security](https://img.shields.io/badge/Topic-ICS_Security-darkred)
+![SCADA](https://img.shields.io/badge/Topic-SCADA-purple)
+![Threat Hunting](https://img.shields.io/badge/Topic-Threat_Hunting-yellow)
+![Incident Response](https://img.shields.io/badge/Topic-Incident_Response-orange)
+![MITRE ATT&CK](https://img.shields.io/badge/Topic-MITRE_ATT%26CK-red)
+![Critical Infrastructure](https://img.shields.io/badge/Topic-Critical_Infrastructure-darkgreen)
+![Military Cyber](https://img.shields.io/badge/Topic-Military_Cybersecurity-green)
 
-Essas *topics* representam o foco técnico do portfólio, cobrindo segurança cibernética aplicada a ambientes críticos, OT/ICS, DFIR, SCADA, resposta a incidentes e modelagem MITRE ATT&CK.
+Essas topics representam o foco técnico do portfólio, cobrindo segurança cibernética aplicada a ambientes críticos, OT/ICS, DFIR, SCADA, resposta a incidentes e modelagem MITRE ATT&CK.
 
-## 🧠 Skills Técnicas
-
-- SOC / NOC
-- DFIR
-- MITRE ATT&CK
-- Threat Hunting
-- Logs & Telemetria
-- Segurança de Infraestruturas Críticas
-- Telecom / Satcom
-- ICS / OT / SCADA
-- PowerShell
-- Python
-- Git
-- Documentação técnica
-
-## 🏗️ Infraestruturas Simuladas
-
-- 🛰️ Satélites
-- 📡 Torres de telecom
-- 🚢 Navios de cruzeiro
-- 💧 Estações de água
-- ⚡ Subestações elétricas
+## 🧠 Skills Técnicasas
 - ☢️ Usinas nucleares
 - 🛡️ Ambientes militares
 - 🏢 Redes corporativas
@@ -90,14 +80,14 @@ Essas *topics* representam o foco técnico do portfólio, cobrindo segurança ci
 
 ## 📚 Documentação Avançada
 
-👉 **Acesse a documentação completa no repositório principal:**
+A documentação principal está organizada no projeto:
 
-[Cyber Operations Control Center (COCC)](https://github.com)
+**Cyber Operations Control Center (COCC)**
 
-Contém arquitetura, threat model, diagramas, cadeia de ataque e DFIR detalhado.
+Inclui arquitetura, threat model, diagramas, cadeia de ataque e documentação DFIR.
 
 ## 📫 Contato
 
-- **Portfólio Web:** [https://github.io](https://github.io)
-- **LinkedIn:** [https://linkedin.com](https://linkedin.com)
-- **GitHub:** [https://github.com](https://github.com)
+- **Portfólio Web:** GitHub Pages
+- **LinkedIn:** Dionisio Xavier
+- **GitHub:** Dionisio Xavier
