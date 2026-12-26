@@ -33,26 +33,14 @@ A proposta é ser simples, acessível e útil tanto para iniciantes quanto para 
 
 ## 🚀 Meus Projetos
 
-### 🛰️ Tower & Satellite Security Mitigation  
-Segurança em torres de transmissão e enlaces satelitais.  
-Checklists, DFIR, MITRE, scripts e documentação avançada.
+* **[Cyber Operations Control Center (COCC)](https://github.com)** — Centro integrado de operações SOC, DFIR, Threat Intelligence e defesa de infraestruturas críticas.
+* **[BlueTeam Log Analyzer](https://github.com)** — Automação em Python para análise de logs com regras Sigma e geração de relatórios.
+* **[Critical Infrastructure CyberDefense](https://github.com)** — Simulações OT/ICS completas para setores de água, energia e nuclear.
+* **[CruiseShip-Sec-Mitigation](https://github.com)** — Defesa cibernética marítima, análise forense e playbooks de resposta.
+* **[Defesa-C2-Cyber](https://github.com)** — Proteção de sistemas de comando e controle, telecomunicações e satélites.
+* **[Tower-Satsec-Mitigation](https://github.com)** — Checklists, scripts e mitigações para torres e enlaces satelitais.
 
-### 🚢 CruiseShip-Sec-Mitigation — Operation Safe Voyage  
-Simulação de defesa cibernética em navio de cruzeiro.  
-GPS spoofing, malware, sabotagem física, DFIR completo.
 
-### 🛡️ Operation Eclipse — Defesa C2 Cyber  
-Campanha avançada de ataque e defesa em infraestrutura crítica.  
-Logs, MITRE, DFIR, cadeia de ataque e mitigação.
-
-### 🎯 AirDefense-Sec-Simulation  
-Simulação de defesa antiaérea com foco em segurança cibernética militar.
-
-### ☢️ Critical-Infrastructure-CyberDefense (Água, Energia, Nuclear)  
-Projeto 3-em-1 com ambientes OT/ICS completos:  
-- Estação de Tratamento de Água  
-- Estação de Distribuição de Energia  
-- Usina Nuclear  
 
 ---
 
