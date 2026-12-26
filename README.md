@@ -2,17 +2,17 @@
 
 ## 🌐 Critical Infrastructure Cyber Defense
 
-![Status](https://shields.io)
-![Focus](https://shields.io)
-![Infra](https://shields.io)
-![SOC](https://shields.io)
-![DFIR](https://shields.io)
-![OT/ICS](https://shields.io)
-![SCADA](https://shields.io)
-![MilitaryCyber](https://shields.io)
-![CriticalInfra](https://shields.io)
-![ThreatHunting](https://shields.io)
-![IncidentResponse](https://shields.io)
+[Status](https://shields.io)
+[Focus](https://shields.io)
+[Infra](https://shields.io)
+[SOC](https://shields.io)
+[DFIR](https://shields.io)
+[OT/ICS](https://shields.io)
+[SCADA](https://shields.io)
+[MilitaryCyber](https://shields.io)
+[CriticalInfra](https://shields.io)
+[ThreatHunting](https://shields.io)
+[IncidentResponse](https://shields.io)
 
 Este portfólio reúne projetos dedicados à **segurança cibernética de infraestruturas críticas**, incluindo ambientes OT/ICS, SCADA, telecom, satcom, defesa militar e simulações completas de DFIR, MITRE ATT&CK, logs, IOCs e resposta a incidentes.
 
