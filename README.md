@@ -126,8 +126,13 @@ Contém arquitetura, threat model, diagramas, cadeia de ataque e DFIR detalhado.
 
 ---
 
+
+
+
 ## 📫 Contato
 
-**LinkedIn:** https://www.linkedin.com/in/dionisio-xavier  
-**GitHub:** https://github.com/DionisioXavier1812  
+* **Portfólio Web:** [dionisioxavier1812.github.io](https://github.io)
+* **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+* **GitHub:** [github.com/DionisioXavier1812](https://github.com/DionisioXavier1812)
+
 
