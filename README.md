@@ -5,7 +5,7 @@
 [Status](https://shields.io)
 [Focus](https://shields.io)
 [Infra](https://shields.io)
-[SOC](https://shields.io)
+[SOC](https://shields.io) 
 [DFIR](https://shields.io)
 [OT/ICS](https://shields.io)
 [SCADA](https://shields.io)
