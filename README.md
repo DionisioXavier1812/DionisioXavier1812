@@ -72,11 +72,20 @@ A proposta é ser simples, acessível e útil tanto para iniciantes quanto para 
 
 Essas topics representam o foco técnico do portfólio, cobrindo segurança cibernética aplicada a ambientes críticos, OT/ICS, DFIR, SCADA, resposta a incidentes e modelagem MITRE ATT&CK.
 
-## 🧠 Skills Técnicasas
-- ☢️ Usinas nucleares
-- 🛡️ Ambientes militares
-- 🏢 Redes corporativas
-- 🔌 ICS/OT/SCADA
+## 🧠 Skills Técnicas
+
+- SOC / NOC e Resposta a Incidentes
+- DFIR e Threat Hunting
+- MITRE ATT&CK e Análise de Logs
+- Segurança OT / ICS / SCADA
+- PowerShell, Python e Git
+
+## 🏗️ Infraestruturas Simuladas
+
+- Satélites e Torres de Telecom
+- Navios de Cruzeiro e Aeroportos
+- Estações de Água, Energia e Usinas Nucleares
+- Ambientes Militares e Redes Corporativas
 
 ## 📚 Documentação Avançada
 
